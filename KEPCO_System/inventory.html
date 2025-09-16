@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>재고 입출고 시스템</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function showMessage(action) {
+      alert(action + " 확인되었습니다.");
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h1>📦 재고 입출고 시스템</h1>
+    <p>원하는 작업을 선택하세요.</p>
+    <div class="button-group">
+      <button class="btn" onclick="showMessage('입고')">입고</button>
+      <button class="btn" onclick="showMessage('출고')">출고</button>
+    </div>
+    <a href="index.html" class="back">← 메인으로</a>
+  </div>
+</body>
+</html>
